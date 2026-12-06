@@ -139,7 +139,7 @@
       "openingDate": "2026-08-29T00:00:00.000Z"
     },
     "3dspc3tigg": {
-      "closingDate": null,
+      "closingDate": "2026-11-27T00:00:00.000Z",
       "company": "Nomura",
       "name": "2027 - Summer Internship (Securitised Products and Private Credit Trading / Structuring)",
       "openingDate": "2026-08-26T00:00:00.000Z"
@@ -325,7 +325,7 @@
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "7hcdw0f751": {
-      "closingDate": null,
+      "closingDate": "2026-12-02T00:00:00.000Z",
       "company": "Nomura",
       "name": "2027 - Global Markets (Sales, Trading, Structuring & Research) - Summer Internship",
       "openingDate": "2026-08-31T00:00:00.000Z"
@@ -721,7 +721,7 @@
       "openingDate": null
     },
     "c6b4ad5916": {
-      "closingDate": null,
+      "closingDate": "2026-12-02T00:00:00.000Z",
       "company": "Nomura",
       "name": "2027 - Global Markets Digital Office - Summer Internship (Quants & Strats)",
       "openingDate": "2026-08-31T00:00:00.000Z"
@@ -799,7 +799,7 @@
       "openingDate": "2026-09-07T00:00:00.000Z"
     },
     "cvvyadayzh": {
-      "closingDate": null,
+      "closingDate": "2026-11-29T00:00:00.000Z",
       "company": "Nomura",
       "name": "2027 - Investment Banking - Coverage & Advisory - Summer Internship",
       "openingDate": "2026-08-28T00:00:00.000Z"
@@ -823,7 +823,7 @@
       "openingDate": "2026-10-19T00:00:00.000Z"
     },
     "d52bzj049j": {
-      "closingDate": null,
+      "closingDate": "2026-11-28T00:00:00.000Z",
       "company": "NatWest Markets",
       "name": "NatWest Markets - Quantitative Analytics - Internship",
       "openingDate": "2026-09-24T00:00:00.000Z"
@@ -1213,7 +1213,7 @@
       "openingDate": null
     },
     "gbignl0m21": {
-      "closingDate": "2026-09-21T00:00:00.000Z",
+      "closingDate": null,
       "company": "IMC Trading",
       "name": "Trader Intern (2027)",
       "openingDate": "2026-07-31T00:00:00.000Z"
@@ -1307,12 +1307,6 @@
       "company": "Colliers",
       "name": "Summer Internship 2027",
       "openingDate": null
-    },
-    "h50v5gyhho": {
-      "closingDate": "2027-01-06T00:00:00.000Z",
-      "company": "OMERS",
-      "name": "Intern, Infrastructure Investments Summer 2027",
-      "openingDate": "2026-12-01T00:00:00.000Z"
     },
     "h6hoo3cydb": {
       "closingDate": null,
@@ -1741,10 +1735,10 @@
       "openingDate": null
     },
     "kk8tgbn1mu": {
-      "closingDate": null,
+      "closingDate": "2027-02-22T00:00:00.000Z",
       "company": "Teza Technologies",
       "name": "2027 Quantitative Research Internship",
-      "openingDate": null
+      "openingDate": "2026-11-28T00:00:00.000Z"
     },
     "km5u0yio7b": {
       "closingDate": null,
@@ -2521,7 +2515,7 @@
       "openingDate": "2026-10-01T00:00:00.000Z"
     },
     "qlvk04173j": {
-      "closingDate": null,
+      "closingDate": "2026-12-02T00:00:00.000Z",
       "company": "Nomura",
       "name": "2027 - Investment Banking - Client Financing Solutions - Summer Internship",
       "openingDate": "2026-08-31T00:00:00.000Z"
@@ -3787,7 +3781,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1179231,
-  "row_count": 631,
-  "updated": "2026-12-06T15:33:33.535802+00:00"
+  "raw_bytes": 1177854,
+  "row_count": 630,
+  "updated": "2026-12-06T22:45:28.288406+00:00"
 }
