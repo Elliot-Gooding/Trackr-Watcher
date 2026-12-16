@@ -367,10 +367,10 @@
       "openingDate": "2026-09-14T00:00:00.000Z"
     },
     "971tbvetgg": {
-      "closingDate": "2027-01-31T00:00:00.000Z",
+      "closingDate": "2026-12-31T00:00:00.000Z",
       "company": "Control Risks",
       "name": "Summer 2027 Consulting Intern Programme",
-      "openingDate": "2026-11-20T00:00:00.000Z"
+      "openingDate": "2026-12-10T00:00:00.000Z"
     },
     "9bsigfoqgo": {
       "closingDate": "2026-10-22T00:00:00.000Z",
@@ -1753,7 +1753,7 @@
       "openingDate": null
     },
     "kmpvb19l8n": {
-      "closingDate": null,
+      "closingDate": "2026-12-11T00:00:00.000Z",
       "company": "First Wealth",
       "name": "Summer Internship 2027",
       "openingDate": "2026-11-25T00:00:00.000Z"
@@ -1969,7 +1969,7 @@
       "openingDate": "2026-08-27T00:00:00.000Z"
     },
     "mg2wuyo7pv": {
-      "closingDate": "2026-10-30T00:00:00.000Z",
+      "closingDate": null,
       "company": "Blackstone",
       "name": "2027 Summer Analyst",
       "openingDate": "2026-06-15T00:00:00.000Z"
@@ -3039,8 +3039,8 @@
     "uhco25svzv": {
       "closingDate": null,
       "company": "Welltower",
-      "name": "2027 Summer Analyst - Real Estate Investments",
-      "openingDate": null
+      "name": "'27 Summer Analyst \u2013 Real Estate Investments",
+      "openingDate": "2026-11-19T00:00:00.000Z"
     },
     "ukoiuzk1z2": {
       "closingDate": null,
@@ -3433,10 +3433,10 @@
       "openingDate": "2026-11-23T00:00:00.000Z"
     },
     "xetcazb7wg": {
-      "closingDate": null,
+      "closingDate": "2027-01-29T00:00:00.000Z",
       "company": "Compass Lexecon",
-      "name": "Intern (Summer 2027)",
-      "openingDate": null
+      "name": "Summer Intern | Competition Practice",
+      "openingDate": "2026-11-10T00:00:00.000Z"
     },
     "xfyqgkgvqu": {
       "closingDate": "2026-11-22T00:00:00.000Z",
@@ -3787,7 +3787,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1182350,
+  "raw_bytes": 1183007,
   "row_count": 631,
-  "updated": "2026-12-16T02:13:33.074815+00:00"
+  "updated": "2026-12-16T17:04:14.354865+00:00"
 }
