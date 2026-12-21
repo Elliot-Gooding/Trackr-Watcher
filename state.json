@@ -30,6 +30,12 @@
       "name": "2027 Commercial & Investment Banking - Sales - Summer Internship",
       "openingDate": "2026-08-31T00:00:00.000Z"
     },
+    "0u604uq5gw": {
+      "closingDate": "2027-01-15T00:00:00.000Z",
+      "company": "William Blair",
+      "name": "Investment Banking Summer Analyst, Secondary Advisory",
+      "openingDate": "2026-12-17T00:00:00.000Z"
+    },
     "0y83pljr03": {
       "closingDate": null,
       "company": "J.P. Morgan",
@@ -1116,6 +1122,12 @@
       "name": "Underwriting Assistant Intern",
       "openingDate": null
     },
+    "ffnuc2ppup": {
+      "closingDate": "2027-01-15T00:00:00.000Z",
+      "company": "William Blair",
+      "name": "Investment Banking Summer Analyst, Fund Placement",
+      "openingDate": "2026-12-17T00:00:00.000Z"
+    },
     "fgvptgvhtm": {
       "closingDate": "2026-10-23T00:00:00.000Z",
       "company": "Deloitte",
@@ -1431,8 +1443,8 @@
     "ifa4g777x0": {
       "closingDate": null,
       "company": "Burford Capital",
-      "name": "Summer Analyst Internship",
-      "openingDate": null
+      "name": "2027 Summer Analyst",
+      "openingDate": "2026-12-11T00:00:00.000Z"
     },
     "igzfyg43go": {
       "closingDate": "2026-09-21T00:00:00.000Z",
@@ -2136,6 +2148,12 @@
       "name": "Summer Internship 2027",
       "openingDate": "2026-09-11T00:00:00.000Z"
     },
+    "nmqqhm25ff": {
+      "closingDate": "2027-01-11T00:00:00.000Z",
+      "company": "TD Securities",
+      "name": "2027 Summer Internship - Investment Banking (Energy, Power and Utilities)",
+      "openingDate": "2026-12-21T00:00:00.000Z"
+    },
     "nqf2tv2w12": {
       "closingDate": null,
       "company": "Leo-Crown Estates",
@@ -2400,6 +2418,12 @@
       "name": "Assessed Internship Programme 2027",
       "openingDate": "2026-09-11T00:00:00.000Z"
     },
+    "prd4ctad6q": {
+      "closingDate": "2027-01-15T00:00:00.000Z",
+      "company": "William Blair",
+      "name": "Investment Banking Summer Analyst, Debt Advisory",
+      "openingDate": "2026-12-21T00:00:00.000Z"
+    },
     "ptdp3w0lho": {
       "closingDate": "2026-11-19T00:00:00.000Z",
       "company": "FTI Consulting",
@@ -2557,10 +2581,10 @@
       "openingDate": "2026-09-07T00:00:00.000Z"
     },
     "quig4d87tl": {
-      "closingDate": null,
+      "closingDate": "2027-01-04T00:00:00.000Z",
       "company": "Teneo",
       "name": "Financial Advisory Internship 2027",
-      "openingDate": null
+      "openingDate": "2026-12-19T00:00:00.000Z"
     },
     "qy3az3ysxe": {
       "closingDate": null,
@@ -2749,10 +2773,10 @@
       "openingDate": null
     },
     "seznp26awp": {
-      "closingDate": null,
+      "closingDate": "2027-01-31T00:00:00.000Z",
       "company": "CITIC CLSA",
-      "name": "Internship Programme 2027",
-      "openingDate": null
+      "name": "International Internship Programme 2027",
+      "openingDate": "2026-12-18T00:00:00.000Z"
     },
     "si17jqldqr": {
       "closingDate": null,
@@ -3787,7 +3811,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1183007,
-  "row_count": 631,
-  "updated": "2026-12-21T14:58:30.100724+00:00"
+  "raw_bytes": 1191778,
+  "row_count": 635,
+  "updated": "2026-12-21T22:58:31.743514+00:00"
 }
