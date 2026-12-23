@@ -1150,7 +1150,7 @@
       "closingDate": null,
       "company": "LMR Partners",
       "name": "Investments Summer Internship 2027",
-      "openingDate": null
+      "openingDate": "2026-12-23T00:00:00.000Z"
     },
     "fiopvw973y": {
       "closingDate": "2026-12-21T00:00:00.000Z",
@@ -2886,6 +2886,12 @@
       "name": "Summer Internship",
       "openingDate": null
     },
+    "t5sx6ty35f": {
+      "closingDate": null,
+      "company": "Sculptor Capital Management",
+      "name": "Real Estate Intern, Acquisitions (NY-based, London Track) \u2013 Summer 2028",
+      "openingDate": "2026-12-23T00:00:00.000Z"
+    },
     "t6kidzr69g": {
       "closingDate": "2026-09-21T00:00:00.000Z",
       "company": "Barings",
@@ -3793,7 +3799,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1192102,
-  "row_count": 632,
-  "updated": "2026-12-22T20:23:21.793701+00:00"
+  "raw_bytes": 1194410,
+  "row_count": 633,
+  "updated": "2026-12-23T13:36:41.922201+00:00"
 }
