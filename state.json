@@ -1914,6 +1914,12 @@
       "name": "Finance Summer Placement",
       "openingDate": null
     },
+    "lqyqifpj5d": {
+      "closingDate": "2027-01-09T00:00:00.000Z",
+      "company": "Centrica",
+      "name": "Commercial Analyst Summer Intern",
+      "openingDate": "2026-12-23T00:00:00.000Z"
+    },
     "ls80h3yvi5": {
       "closingDate": null,
       "company": "Convex Insurance",
@@ -3031,10 +3037,10 @@
       "openingDate": "2026-09-11T00:00:00.000Z"
     },
     "u90ffc8sht": {
-      "closingDate": null,
+      "closingDate": "2027-01-09T00:00:00.000Z",
       "company": "Centrica",
       "name": "Finance Summer Internship",
-      "openingDate": null
+      "openingDate": "2026-12-23T00:00:00.000Z"
     },
     "u93cajpqae": {
       "closingDate": "2026-10-16T00:00:00.000Z",
@@ -3456,6 +3462,12 @@
       "name": "2027 Summer Internship",
       "openingDate": "2026-10-05T00:00:00.000Z"
     },
+    "xihfsjlhmx": {
+      "closingDate": "2027-01-09T00:00:00.000Z",
+      "company": "Centrica",
+      "name": "Business Management Summer Intern",
+      "openingDate": "2026-12-23T00:00:00.000Z"
+    },
     "xiil4fa6jd": {
       "closingDate": null,
       "company": "Lenovo",
@@ -3573,8 +3585,8 @@
     "y3j1tl8p6b": {
       "closingDate": null,
       "company": "BGF",
-      "name": "2027 Summer Internship Programme",
-      "openingDate": null
+      "name": "Summer Internship 2027",
+      "openingDate": "2026-12-23T00:00:00.000Z"
     },
     "y3w9g98r3u": {
       "closingDate": null,
@@ -3799,7 +3811,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1194410,
-  "row_count": 633,
-  "updated": "2026-12-23T13:36:41.922201+00:00"
+  "raw_bytes": 1198561,
+  "row_count": 635,
+  "updated": "2026-12-23T19:55:18.842914+00:00"
 }
