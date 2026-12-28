@@ -3520,7 +3520,7 @@
       "closingDate": null,
       "company": "Dare",
       "name": "Trading Summer Internship 2027",
-      "openingDate": null
+      "openingDate": "2026-12-28T00:00:00.000Z"
     },
     "xq0kqq87g7": {
       "closingDate": null,
@@ -3811,7 +3811,7 @@
       "openingDate": "2026-10-06T00:00:00.000Z"
     }
   },
-  "raw_bytes": 1198561,
+  "raw_bytes": 1198762,
   "row_count": 635,
-  "updated": "2026-12-27T23:45:17.449993+00:00"
+  "updated": "2026-12-28T16:24:07.613524+00:00"
 }
